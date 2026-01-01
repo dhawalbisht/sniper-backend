@@ -1,0 +1,62 @@
+{
+    "healthcare": [
+        "site:instagram.com \"dentist\" \"@gmail.com\" OR \"@yahoo.com\" OR \"@hotmail.com\" OR \"@outlook.com\" OR \"@aol.com\"",
+        "site:linkedin.com/in \"clinic manager\" \"contact\" OR \"email\" OR \"phone\"",
+        "site:twitter.com \"healthcare consultant\" \"@gmail.com\" OR \"@outlook.com\"",
+        "site:yelp.com \"dental clinic\" \"contact us\" OR \"phone number\" OR \"email\"",
+        "site:goodfirms.co \"healthcare app development\" \"contact\" OR \"@gmail.com\"",
+        "site:manta.com \"medical services\" \"email\" OR \"contact\"",
+        "site:superpages.com \"dental office\" \"phone\" OR \"email\"",
+        "site:sortlist.com \"healthcare digital marketing\" \"contact\" OR \"email\"",
+        "intext:\"dentist near me\" inurl:contact",
+        "intitle:\"dental clinic\" AND (\"contact us\" OR \"email us\") AND \"@gmail.com\""
+    ],
+    "real_estate": [
+        "site:linkedin.com/in \"real estate agent\" \"contact\" OR \"email\" OR \"phone\"",
+        "site:instagram.com \"real estate agent\" \"@gmail.com\" OR \"@yahoo.com\"",
+        "site:twitter.com \"realtor\" \"@gmail.com\" OR \"@outlook.com\"",
+        "site:designrush.com \"real estate website\" \"contact\"",
+        "site:sortlist.com \"real estate marketing\" \"email\"",
+        "site:yelp.com \"real estate agent\" \"contact us\" OR \"phone\"",
+        "site:manta.com \"real estate services\" \"email\"",
+        "inurl:real-estate intext:\"@gmail.com\" OR \"@yahoo.com\"",
+        "intitle:\"property agent\" AND (\"email\" OR \"phone number\")",
+        "site:superpages.com \"realtor\" \"contact\" OR \"email\""
+    ],
+    "tech_startups": [
+        "site:linkedin.com/in \"startup founder\" \"contact\" OR \"email\"",
+        "site:ycombinator.com \"fintech startup\" \"contact\"",
+        "site:angel.co \"startup\" \"@gmail.com\" OR \"@outlook.com\"",
+        "site:twitter.com \"startup CTO\" \"@gmail.com\" OR \"@yahoo.com\"",
+        "site:designrush.com \"software development\" \"contact us\"",
+        "site:sortlist.com \"mobile app startup\" \"email\"",
+        "inurl:about intext:\"SaaS company\" AND (\"email\" OR \"contact\")",
+        "intitle:\"startup company\" AND (\"contact us\" OR \"@gmail.com\")",
+        "site:goodfirms.co \"startup app development\" \"email\"",
+        "site:manta.com \"technology startup\" \"phone\" OR \"email\""
+    ],
+    "banking": [
+        "site:linkedin.com/in \"bank manager\" \"email\" OR \"contact\"",
+        "site:angel.co \"fintech company\" \"contact us\" OR \"@gmail.com\"",
+        "site:sortlist.com \"banking solutions\" \"email\"",
+        "site:goodfirms.co \"fintech software\" \"contact\"",
+        "intext:\"bank loan officer\" AND (\"@gmail.com\" OR \"email\")",
+        "site:twitter.com \"fintech advisor\" \"@gmail.com\" OR \"@outlook.com\"",
+        "site:superpages.com \"bank branch\" \"phone\" OR \"email\"",
+        "site:designrush.com \"fintech website\" \"contact us\"",
+        "inurl:banking-services intext:\"contact\" OR \"email\"",
+        "site:yelp.com \"loan consultant\" \"contact\" OR \"email\""
+    ],
+    "power_energy": [
+        "site:linkedin.com/in \"energy consultant\" \"email\" OR \"contact\"",
+        "site:angel.co \"clean energy startup\" \"email\"",
+        "site:sortlist.com \"renewable energy marketing\" \"contact\"",
+        "site:designrush.com \"solar energy\" \"email\" OR \"phone\"",
+        "site:yelp.com \"solar panel installation\" \"contact us\" OR \"@gmail.com\"",
+        "intext:\"energy consultant\" AND (\"@gmail.com\" OR \"email\")",
+        "site:superpages.com \"energy services\" \"contact\"",
+        "intitle:\"power solutions\" AND (\"email\" OR \"contact us\")",
+        "site:manta.com \"renewable energy\" \"email\" OR \"phone\"",
+        "site:goodfirms.co \"energy management software\" \"contact us\""
+    ]
+}

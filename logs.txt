@@ -1,0 +1,135 @@
+INFO     [telemetry] Anonymized telemetry enabled. See https://docs.browser-use.com/development/telemetry for more information.
+
+Processing: delhi_tech_clients - site:producthunt.com "delhi startup" "software" ("contact" OR "email")
+INFO     [agent] 🧠 Starting a browser-use agent v0.2.5 with base_model=gpt-4o +tools +memory extraction_model=gpt-4o 
+INFO     [agent] 🚀 Starting task: 
+Your objective is to comprehensively scrape company leads for the delhi_tech_clients industry using:
+site:producthunt.com "delhi startup" "software" ("contact" OR "email")
+
+INSTRUCTIONS:
+1. Perform Google search using the provided dork
+2. If CAPTCHA appears:
+   - Describe it in detail
+   - Note the URL where it appeared
+   - Skip this dork entirely (don't proceed to next pages)
+3. Extraction process:
+   a. On the current page:
+      - Extract ALL available leads without skipping any
+      - Continue scraping until no more leads are detectable on the page
+   b. Only after completely scraping current page till end:
+      - Move to next page if available (max 2 pages total)
+      - Repeat the exhaustive extraction process
+4. For each result extract these details (if available):
+   - Company name (from title, snippet, or visible text)
+   - Website URL (primary link from result or alternative profile links)
+   - All visible contact information:
+     * Email addresses
+     * Phone numbers
+   - Physical location (any address or geographic reference)
+   - Services/products offered (inferred from context)
+   - Category: "delhi_tech_clients" (as provided)
+   - Page number where lead was found (1 or 2)
+
+DATA QUALITY REQUIREMENTS:
+- Extract ALL available data points from each lead
+- Never skip a lead unless it's completely empty/no data
+- Include partial leads (mark missing fields as "N/A")
+- For contacts: extract ALL found emails/phones, not just first one
+- Verify URLs are clickable/complete
+
+OUTPUT FORMAT:
+Return structured JSON with:
+- "search_dork": the dork used
+- "category": the provided category
+- "page_count": number of pages scraped (0 if CAPTCHA)
+- "leads": array of all found leads
+- "captcha_encountered": boolean (true if blocked)
+- "captcha_details": description if encountered
+
+Return ALL valid data, prioritizing completeness over perfection. Only skip if CAPTCHA appears.
+
+INFO     [browser] 🌎 Launching local browser driver=playwright channel=chromium user_data_dir=~\.config\browseruse\profiles\default
+INFO     [agent] 📍 Step 1: Evaluating page with 0 interactive elements on: about:blank
+================================================================================
+INFO     [agent] 🧠 LLM call => ChatOpenAI [✉️ 7 msg, ~2973 tk, 7604 char] => JSON out + 🔨 20 tools (function_calling)
+INFO     [agent] ❓ Eval: Unknown - This is the initial step, so no previous goals have been evaluated.
+INFO     [agent] 🧠 Memory: Starting the task to scrape company leads for the delhi_tech_clients industry using the specified Google dork. 0 out of 2 pages scraped.
+INFO     [agent] 🎯 Next goal: Perform a Google search using the provided dork: site:producthunt.com "delhi startup" "software" ("contact" OR "email").
+INFO     [controller] 🔍  Searched for "site:producthunt.com "delhi startup" "software" ("contact" OR "email")" in Google
+INFO     [agent] ☑️ Executed action 1/1: search_google
+INFO     [agent] 📍 Step 2: Ran 1 actions in 10.12s: ✅ 1
+INFO     [agent] 📍 Step 2: Evaluating page with 53 interactive elements on: https://www.google.com/search?q=site:producthunt.c...
+================================================================================
+INFO     [agent] 🧠 LLM call => ChatOpenAI [✉️ 10 msg, ~4194 tk, 10671 char] => JSON out + 🔨 20 tools (function_calling)
+INFO     [agent] 👍 Eval: Success - The Google search was performed using the specified dork.
+INFO     [agent] 🧠 Memory: Performed a Google search using the dork: site:producthunt.com "delhi startup" "software" ("contact" OR "email"). No direct results found with quotes, but results without quotes are available. 0 out of 2 pages scraped.
+INFO     [agent] 🎯 Next goal: Extract all available leads from the current Google search results page, focusing on the results without quotes.
+INFO     [controller] 📄  Extracted from page
+: ```json
+{
+  "page_number": 1,
+  "delhi_tech_clients": [
+    {
+      "company_name": "Freelance Android Developer in Noida",
+      "website_url": "https://www.producthunt.com/products/freelance-android-developer-in-noida",
+      "location": "Noida, Delhi NCR",
+      "services": "Freelance Mobile Apps developer service",
+      "category": "delhi_tech_clients"
+    },
+    {
+      "company_name": "Conva.AI",
+      "website_url": "https://www.producthunt.com/posts/conva-ai",
+      "services": "Build an AI Assistant for your App",
+      "category": "delhi_tech_clients"
+    },
+    {
+      "company_name": "E-junkie.com",
+      "website_url": "https://www.producthunt.com/p/general/2203-i-m-robin-i-started-e-junkie-com-to-successfully-gain-my-own-financial-freedom-ama",
+      "services": "E-commerce solutions",
+      "category": "delhi_tech_clients"
+    },
+    {
+      "company_name": "Lokly",
+      "website_url": "https://www.producthunt.com/products/lokly",
+      "services": "Compliance software, Customer support tools, E-signature apps",
+      "category": "delhi_tech_clients"
+    },
+    {
+      "company_name": "Neta",
+      "website_url": "https://www.producthunt.com/products/neta",
+      "services": "Compliance software, Customer support tools, E-signature apps",
+      "category": "delhi_tech_clients"
+    },
+    {
+      "company_name": "Product Manager MBA",
+      "website_url": "https://www.producthunt.com/products/product-manager-mba-2",
+      "services": "Product Management MBA course",
+      "category": "delhi_tech_clients"
+    },
+    {
+      "company_name": "GoClip",
+      "website_url": "https://www.producthunt.com/products/goclip",
+      "services": "Short video sharing platform for job seekers and recruiters",
+      "category": "delhi_tech_clients"
+    },
+    {
+      "company_name": "LEAD School",
+      "website_url": "https://www.producthunt.com/stories/lead-school-the-anti-edtech",
+      "services": "Smart curriculum, management software, teaching apps",
+      "category": "delhi_tech_clients"
+    }
+  ]
+}
+```
+
+INFO     [agent] ☑️ Executed action 1/1: extract_content
+INFO     [agent] 📍 Step 3: Ran 1 actions in 14.99s: ✅ 1
+INFO     [agent] 📍 Step 3: Evaluating page with 53 interactive elements on: https://www.google.com/search?q=site:producthunt.c...
+================================================================================
+INFO     [agent] 🧠 LLM call => ChatOpenAI [✉️ 13 msg, ~5158 tk, 12757 char] => JSON out + 🔨 20 tools (function_calling)
+WARNING  [agent] ❌ Result failed 1/3 times:
+ Rate limit reached. Waiting before retry.
+INFO     [agent] 📍 Step 3: Ran 1 actions in 25.80s: ❌ 1
+INFO     [agent] 📍 Step 3: Evaluating page with 53 interactive elements on: https://www.google.com/search?q=site:producthunt.c...
+================================================================================
+INFO     [agent] 🧠 LLM call => ChatOpenAI [✉️ 14 msg, ~5176 tk, 12812 char] => JSON out + 🔨 20 tools (function_calling)

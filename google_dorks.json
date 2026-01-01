@@ -1,0 +1,24 @@
+{
+  "delhi_tech_clients": [
+    "site:linkedin.com/in (\"CTO\" OR \"CEO\" OR \"Founder\" OR \"Manager\") (\"software development\" OR \"web development\" OR \"mobile app development\") delhi (\"looking for service\" OR \"hiring\" OR \"need\") (\"@gmail.com\" OR \"contact\")",
+    "site:justdial.com \"software development\" delhi \"contact details\"",
+    "site:quikr.com \"web development company\" delhi \"contact\"",
+    "site:india.gov.in \"software services\" delhi \"business directory\" \"contact us\"",
+    "site:glassdoor.com \"mobile app development\" delhi \"company\" \"email address\"",
+    "site:startupindia.gov.in \"software\" delhi \"IT services\" \"contact\"",
+    "site:angel.co \"software development\" delhi (\"looking for\" OR \"hiring\") (\"contact\" OR \"email\")",
+    "inurl:contact-us delhi (\"software company\" OR \"web developer\" OR \"mobile app\") \"email\"",
+    "intitle:\"software development company delhi\" \"contact\" OR \"email\"",
+    "site:linkedin.com/company (\"IT services\" OR \"software solutions\") delhi \"contact us\"",
+    "filetype:pdf delhi \"software development\" \"pitch deck\" \"contact\"",
+    "site:twitter.com \"delhi startup\" (\"need software\" OR \"looking for developer\") (\"DM\" OR \"contact\")",
+    "site:indiabizclub.com \"IT company\" delhi \"contact details\"",
+    "intext:\"looking for software development services\" delhi (\"email\" OR \"contact\")",
+    "site:nasscom.in \"delhi\" \"software services\" \"member directory\" \"contact\"",
+    "site:yellowpages.in \"web development\" delhi \"contact number\"",
+    "site:linkedin.com/in (\"project manager\" OR \"tech lead\") delhi (\"hiring\" OR \"looking for service\") (\"email\" OR \"contact\")",
+    "site:github.com intext:\"delhi\" \"software development\" \"contact\"",
+    "inurl:clients delhi \"software company\" \"email\"",
+    "site:producthunt.com \"delhi startup\" \"software\" (\"contact\" OR \"email\")"
+  ]
+}
